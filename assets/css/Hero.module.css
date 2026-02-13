@@ -1,0 +1,35 @@
+.heroSection {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 1.5rem;
+}
+
+.heroTitle {
+  font-size: 3rem; /* ~text-5xl */
+  font-weight: bold;
+  margin-bottom: 1rem; /* ~mb-4 */
+}
+
+.heroText {
+  font-size: 1.125rem; /* ~text-lg */
+  color: #4b5563; /* gray-600 */
+  max-width: 32rem; /* ~max-w-2xl */
+  margin-bottom: 2rem; /* ~mb-8 */
+}
+
+.heroButton {
+  background-color: #000;
+  color: #fff;
+  padding: 0.75rem 1.5rem; /* px-6 py-3 */
+  border-radius: 0.5rem; /* rounded-lg */
+  transition: background-color 0.3s;
+  cursor: pointer;
+}
+
+.heroButton:hover {
+  background-color: #1f2937; /* hover:bg-gray-800 */
+}
